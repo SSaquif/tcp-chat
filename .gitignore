@@ -1,0 +1,24 @@
+# Compiled objects
+*.o
+*.obj
+
+# Static and shared libraries
+*.a
+*.so
+*.dylib
+
+# Executables and binaries
+*.out
+*.exe
+server
+
+# Build output directories
+build/
+bin/
+
+# Dependency files
+*.d
+
+# Editor/OS noise
+*~
+.DS_Store
